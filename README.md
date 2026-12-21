@@ -123,14 +123,6 @@ Plataforma completa de e-commerce desenvolvida em Django.
 
 ---
 
-## ☁️ CloudHub
-
-Comunidade focada em infraestrutura, servidores Linux, programação e compartilhamento de conhecimento.
-
-🔗 https://danielmelloo.github.io/CloudHub/
-
----
-
 ## 📦 dmtoolbox
 
 Biblioteca Python criada para automatizar tarefas comuns de desenvolvimento e administração de sistemas.
